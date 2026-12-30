@@ -1,1 +1,9 @@
-y
+{
+  "name": "DPCRIS \u2014 Malawi Postal & Courier Platform",
+  "short_name": "DPCRIS",
+  "description": "Digital Postal and Courier Regulatory Information System (MACRA 2026 Build Digital Innovation Challenge)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#edeae4",
+  "theme_color": "#141418"
+}
